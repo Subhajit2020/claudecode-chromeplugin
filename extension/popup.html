@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Form to Sheet Webhook</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header>
+    <h1>Form Submissions</h1>
+    <button id="refresh" title="Refresh">&#x21bb;</button>
+  </header>
+
+  <div id="status" class="status"></div>
+
+  <table id="table" class="hidden">
+    <thead></thead>
+    <tbody></tbody>
+  </table>
+
+  <footer>
+    <a id="open-sheet" href="#" target="_blank" rel="noopener" class="hidden">Open Google Sheet</a>
+    <a id="open-options" href="#">Settings</a>
+  </footer>
+
+  <script src="shared.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
